@@ -13,3 +13,4 @@ __pycache__/
 # Downloaded Statcast data
 data/
 *.log
+outputs/
