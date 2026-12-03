@@ -9,3 +9,8 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Downloaded Statcast data
+data/
+*.log
+outputs/
